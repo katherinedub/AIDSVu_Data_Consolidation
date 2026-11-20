@@ -1,0 +1,22 @@
+{
+  "steps": [
+    {
+      "name": "Finishing up...",
+      "status": "succeeded",
+      "description": null,
+      "stepDetail": null
+    },
+    {
+      "name": "Running postStartCommand...",
+      "status": "succeeded",
+      "description": null,
+      "stepDetail": "[ -f /etc/devcontainer-copilot-cli/auto-update ] && copilot update || ********"
+    },
+    {
+      "name": "Done",
+      "status": "succeeded",
+      "description": null,
+      "stepDetail": null
+    }
+  ]
+}

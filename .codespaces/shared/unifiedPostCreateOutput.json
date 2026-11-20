@@ -1,0 +1,9 @@
+{
+  "steps": [
+    {
+      "name": "Running postStartCommand...",
+      "status": "succeeded",
+      "stepDetail": "[ -f /etc/devcontainer-copilot-cli/auto-update ] && copilot update || ********"
+    }
+  ]
+}
