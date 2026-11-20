@@ -7083,3 +7083,433 @@ Extension host agent listening on 34579
   address: '127.0.0.1',
   port: 29639
 }
+[2026-11-20T16:47:22.861Z] Stop (1798130 ms): Run in container: /bin/sh
+[2026-11-20T16:47:22.861Z] Stop (1789579 ms): Run in container: /home/codespace/.vscode-remote/bin/8a14f0cc1b08d531eb83255ea3764ae22aa932b5/bin/code-server --log trace --force-disable-user-env --server-data-dir /home/codespace/.vscode-remote --accept-server-license-terms --host 127.0.0.1 --port 0 --connection-token-file /home/codespace/.vscode-remote/data/Machine/.connection-token-8a14f0cc1b08d531eb83255ea3764ae22aa932b5 --extensions-download-dir /home/codespace/.vscode-remote/extensionsCache --start-server  --enable-remote-auto-shutdown --skip-requirements-check
+[2026-11-20T16:47:22.862Z] Stop (1798482 ms): Run in container: /bin/sh
+[2026-11-20T16:51:20.910Z] @microsoft/vscode-dev-containers-cli 0.95.0.
+[2026-11-20T16:51:20.910Z] Start: Resolving Remote for VSC start
+[2026-11-20T16:51:20.915Z] Start: Run: docker ps -q -a --filter label=Type=codespaces
+[2026-11-20T16:51:20.989Z] Stop (74 ms): Run: docker ps -q -a --filter label=Type=codespaces
+[2026-11-20T16:51:20.990Z] Start: Run: docker inspect --type container 72a38a056d0d
+[2026-11-20T16:51:21.030Z] Stop (40 ms): Run: docker inspect --type container 72a38a056d0d
+[2026-11-20T16:51:21.032Z] Start: Inspecting container
+[2026-11-20T16:51:21.032Z] Stop (0 ms): Inspecting container
+[2026-11-20T16:51:21.033Z] Start: Run in container: /bin/sh
+[2026-11-20T16:51:21.039Z] Start: Run in container: uname -m
+[2026-11-20T16:51:21.159Z] x86_64
+[2026-11-20T16:51:21.159Z] 
+[2026-11-20T16:51:21.160Z] Stop (121 ms): Run in container: uname -m
+[2026-11-20T16:51:21.160Z] Start: Run in container: (cat /etc/os-release || cat /usr/lib/os-release) 2>/dev/null
+[2026-11-20T16:51:21.166Z] PRETTY_NAME="Ubuntu 24.04.5 LTS"
+NAME="Ubuntu"
+VERSION_ID="24.04"
+VERSION="24.04.5 LTS (Noble Numbat)"
+VERSION_CODENAME=noble
+ID=ubuntu
+ID_LIKE=debian
+HOME_URL="https://www.ubuntu.com/"
+SUPPORT_URL="https://help.ubuntu.com/"
+BUG_REPORT_URL="https://bugs.launchpad.net/ubuntu/"
+PRIVACY_POLICY_URL="https://www.ubuntu.com/legal/terms-and-policies/privacy-policy"
+UBUNTU_CODENAME=noble
+LOGO=ubuntu-logo
+[2026-11-20T16:51:21.166Z] 
+[2026-11-20T16:51:21.166Z] Stop (6 ms): Run in container: (cat /etc/os-release || cat /usr/lib/os-release) 2>/dev/null
+[2026-11-20T16:51:21.166Z] Start: Run in container:  (command -v getent >/dev/null 2>&1 && getent passwd 'codespace' || grep -E '^codespace|^[^:]*:[^:]*:codespace:' /etc/passwd || ********)
+[2026-11-20T16:51:21.171Z] Stop (5 ms): Run in container:  (command -v getent >/dev/null 2>&1 && getent passwd 'codespace' || grep -E '^codespace|^[^:]*:[^:]*:codespace:' /etc/passwd || ********)
+[2026-11-20T16:51:21.174Z] Start: Run in container: test -d '/home/codespace/.vscode-remote'
+[2026-11-20T16:51:21.177Z] 
+[2026-11-20T16:51:21.177Z] 
+[2026-11-20T16:51:21.177Z] Stop (3 ms): Run in container: test -d '/home/codespace/.vscode-remote'
+[2026-11-20T16:51:21.177Z] Start: Run in container: test ! -f '/home/codespace/.vscode-remote/data/Machine/.writeMachineSettingsMarker' && set -o noclobber && mkdir -p '/home/codespace/.vscode-remote/data/Machine' && { > '/home/codespace/.vscode-remote/data/Machine/.writeMachineSettingsMarker' ; } 2> /dev/null
+[2026-11-20T16:51:21.180Z] 
+[2026-11-20T16:51:21.180Z] 
+[2026-11-20T16:51:21.180Z] Exit code 1
+[2026-11-20T16:51:21.180Z] Stop (3 ms): Run in container: test ! -f '/home/codespace/.vscode-remote/data/Machine/.writeMachineSettingsMarker' && set -o noclobber && mkdir -p '/home/codespace/.vscode-remote/data/Machine' && { > '/home/codespace/.vscode-remote/data/Machine/.writeMachineSettingsMarker' ; } 2> /dev/null
+[2026-11-20T16:51:21.181Z] Start: Run in container: cat /home/codespace/.vscode-remote/data/Machine/settings.json
+[2026-11-20T16:51:21.232Z] {
+	"go.toolsManagement.checkForUpdates": "local",
+	"go.useLanguageServer": ********,
+	"go.gopath": "/go",
+	"python.defaultInterpreterPath": "/home/codespace/.python/current/bin/python3",
+	"jupyter.kernels.filter": [
+		{
+			"path": "/opt/conda/bin/python",
+			"type": "pythonEnvironment"
+		},
+		{
+			"path": "/bin/python2",
+			"type": "pythonEnvironment"
+		},
+		{
+			"path": "/usr/bin/python2",
+			"type": "pythonEnvironment"
+		},
+		{
+			"path": "/usr/local/python/current/bin/python3",
+			"type": "pythonEnvironment"
+		},
+		{
+			"path": "/usr/local/python/current/bin/python",
+			"type": "pythonEnvironment"
+		},
+		{
+			"path": "/usr/bin/python3",
+			"type": "pythonEnvironment"
+		},
+		{
+			"path": "/bin/python3",
+			"type": "pythonEnvironment"
+		}
+	],
+	"lldb.executable": "/usr/bin/lldb",
+	"github.copilot.chat.codeGeneration.instructions": [
+		{
+			"text": "This workspace is in a dev container running on \"Ubuntu 24.04.5 LTS\".\n\nUse `\"$BROWSER\" <url>` to open a webpage in the host's default browser.\n\nSome of the command line tools available on the `PATH`: `apt`, `dpkg`, `docker`, `git`, `gh`, `kubectl`, `curl`, `wget`, `ssh`, `scp`, `rsync`, `gpg`, `ps`, `lsof`, `netstat`, `top`, `tree`, `find`, `grep`, `zip`, `unzip`, `tar`, `gzip`, `bzip2`, `xz`"
+		}
+	]
+}
+[2026-11-20T16:51:21.232Z] 
+[2026-11-20T16:51:21.232Z] Stop (51 ms): Run in container: cat /home/codespace/.vscode-remote/data/Machine/settings.json
+[2026-11-20T16:51:21.234Z] Start: Run in container: test ! -f '/home/codespace/.vscode-remote/data/Machine/.writeMachineMCPConfigMarker' && set -o noclobber && mkdir -p '/home/codespace/.vscode-remote/data/Machine' && { > '/home/codespace/.vscode-remote/data/Machine/.writeMachineMCPConfigMarker' ; } 2> /dev/null
+[2026-11-20T16:51:21.237Z] 
+[2026-11-20T16:51:21.237Z] 
+[2026-11-20T16:51:21.237Z] Exit code 1
+[2026-11-20T16:51:21.237Z] Stop (3 ms): Run in container: test ! -f '/home/codespace/.vscode-remote/data/Machine/.writeMachineMCPConfigMarker' && set -o noclobber && mkdir -p '/home/codespace/.vscode-remote/data/Machine' && { > '/home/codespace/.vscode-remote/data/Machine/.writeMachineMCPConfigMarker' ; } 2> /dev/null
+[2026-11-20T16:51:21.239Z] Start: Run in container: test -d '/home/codespace/.vscode-remote/bin/8a14f0cc1b08d531eb83255ea3764ae22aa932b5'
+[2026-11-20T16:51:21.326Z] 
+[2026-11-20T16:51:21.327Z] 
+[2026-11-20T16:51:21.327Z] Exit code 1
+[2026-11-20T16:51:21.327Z] Stop (88 ms): Run in container: test -d '/home/codespace/.vscode-remote/bin/8a14f0cc1b08d531eb83255ea3764ae22aa932b5'
+[2026-11-20T16:51:21.327Z] Start: Run in container: test -d '/vscode/bin/linux-x64/8a14f0cc1b08d531eb83255ea3764ae22aa932b5'
+[2026-11-20T16:51:21.331Z] 
+[2026-11-20T16:51:21.332Z] 
+[2026-11-20T16:51:21.332Z] Exit code 1
+[2026-11-20T16:51:21.332Z] Stop (5 ms): Run in container: test -d '/vscode/bin/linux-x64/8a14f0cc1b08d531eb83255ea3764ae22aa932b5'
+[2026-11-20T16:51:21.333Z] Installing VS Code Server for commit 8a14f0cc1b08d531eb83255ea3764ae22aa932b5
+[2026-11-20T16:51:21.333Z] Start: Run in container: /bin/sh
+[2026-11-20T16:51:21.340Z] Start: Unpacking VS Code Server
+[2026-11-20T16:51:21.340Z] 8a14f0cc1b08d531eb83255ea3764ae22aa932b5 linux-x64 stable  
+[2026-11-20T16:51:21.341Z] Start: Run: tar --no-same-owner -xzf /.codespaces/agent/mount/cache/serverCache/8a14f0cc1b08d531eb83255ea3764ae22aa932b5/vscode-server-linux-x64.tar.gz --strip-components 1 -C /.codespaces/agent/mount/cache/bin/linux-x64/8a14f0cc1b08d531eb83255ea3764ae22aa932b5_1795193481340
+[2026-11-20T16:51:28.339Z] Stop (6998 ms): Run: tar --no-same-owner -xzf /.codespaces/agent/mount/cache/serverCache/8a14f0cc1b08d531eb83255ea3764ae22aa932b5/vscode-server-linux-x64.tar.gz --strip-components 1 -C /.codespaces/agent/mount/cache/bin/linux-x64/8a14f0cc1b08d531eb83255ea3764ae22aa932b5_1795193481340
+[2026-11-20T16:51:28.340Z] Stop (7000 ms): Unpacking VS Code Server
+[2026-11-20T16:51:28.340Z] Start: Run in container: mkdir -p '/home/codespace/.vscode-remote/bin' && ln -snf '/vscode/bin/linux-x64/8a14f0cc1b08d531eb83255ea3764ae22aa932b5' '/home/codespace/.vscode-remote/bin/8a14f0cc1b08d531eb83255ea3764ae22aa932b5'
+[2026-11-20T16:51:28.416Z] 
+[2026-11-20T16:51:28.417Z] 
+[2026-11-20T16:51:28.417Z] Stop (77 ms): Run in container: mkdir -p '/home/codespace/.vscode-remote/bin' && ln -snf '/vscode/bin/linux-x64/8a14f0cc1b08d531eb83255ea3764ae22aa932b5' '/home/codespace/.vscode-remote/bin/8a14f0cc1b08d531eb83255ea3764ae22aa932b5'
+[2026-11-20T16:51:28.417Z] Start: Run in container: touch '/vscode/bin/linux-x64/8a14f0cc1b08d531eb83255ea3764ae22aa932b5' && cd '/vscode/bin/linux-x64' && ls -td *[^_]????????????? | tail -n +10 | xargs rm -rf
+[2026-11-20T16:51:28.417Z] Start: Run in container: test -x '/home/codespace/.vscode-remote/bin/8a14f0cc1b08d531eb83255ea3764ae22aa932b5/bin/helpers/check-requirements.sh'
+[2026-11-20T16:51:28.421Z] 
+[2026-11-20T16:51:28.421Z] 
+[2026-11-20T16:51:28.421Z] Stop (4 ms): Run in container: test -x '/home/codespace/.vscode-remote/bin/8a14f0cc1b08d531eb83255ea3764ae22aa932b5/bin/helpers/check-requirements.sh'
+[2026-11-20T16:51:28.421Z] Start: Run in container: '/home/codespace/.vscode-remote/bin/8a14f0cc1b08d531eb83255ea3764ae22aa932b5/bin/helpers/check-requirements.sh'
+[2026-11-20T16:51:28.966Z] 
+[2026-11-20T16:51:28.967Z] 
+[2026-11-20T16:51:28.967Z] Stop (550 ms): Run in container: touch '/vscode/bin/linux-x64/8a14f0cc1b08d531eb83255ea3764ae22aa932b5' && cd '/vscode/bin/linux-x64' && ls -td *[^_]????????????? | tail -n +10 | xargs rm -rf
+[2026-11-20T16:51:29.812Z] 
+[2026-11-20T16:51:29.812Z] 
+[2026-11-20T16:51:29.812Z] Stop (1391 ms): Run in container: '/home/codespace/.vscode-remote/bin/8a14f0cc1b08d531eb83255ea3764ae22aa932b5/bin/helpers/check-requirements.sh'
+[2026-11-20T16:51:29.812Z] userEnvProbe: loginInteractiveShell (default)
+[2026-11-20T16:51:29.813Z] Start: Run in container: test -f '/workspaces/.codespaces/.persistedshare/devcontainers-cli/cache/env-loginInteractiveShell.json'
+[2026-11-20T16:51:29.814Z] 
+[2026-11-20T16:51:29.814Z] 
+[2026-11-20T16:51:29.814Z] Stop (1 ms): Run in container: test -f '/workspaces/.codespaces/.persistedshare/devcontainers-cli/cache/env-loginInteractiveShell.json'
+[2026-11-20T16:51:29.815Z] Start: Run in container: for pid in `cd /proc && ls -d [0-9]*`; do { echo $pid ; readlink /proc/$pid/cwd || echo ; readlink /proc/$pid/ns/mnt || echo ; cat /proc/$pid/stat | tr "
+[2026-11-20T16:51:29.964Z] Stop (149 ms): Run in container: for pid in `cd /proc && ls -d [0-9]*`; do { echo $pid ; readlink /proc/$pid/cwd || echo ; readlink /proc/$pid/ns/mnt || echo ; cat /proc/$pid/stat | tr "
+[2026-11-20T16:51:29.964Z] Start: Run in container: cat '/workspaces/.codespaces/.persistedshare/devcontainers-cli/cache/env-loginInteractiveShell.json'
+[2026-11-20T16:51:29.966Z] {
+	"SHELL": "/bin/bash",
+	"NUGET_XMLDOC_MODE": "skip",
+	"NVM_INC": "/usr/local/share/nvm/versions/node/v24.22.2/include/node",
+	"HOSTNAME": "codespaces-c85a08",
+	"JAVA_ROOT": "/home/codespace/java",
+	"JAVA_HOME": "/usr/local/sdkman/candidates/java/current",
+	"DOTNET_ROOT": "/usr/share/dotnet",
+	"CODESPACES": "********",
+	"GRADLE_HOME": "/usr/local/sdkman/candidates/gradle/current",
+	"PYTHON_ROOT": "/home/codespace/.python",
+	"DOTNET_SKIP_FIRST_TIME_EXPERIENCE": "1",
+	"SDKMAN_CANDIDATES_DIR": "/usr/local/sdkman/candidates",
+	"SDKMAN_BROKER_API": "https://broker.sdkman.io",
+	"PIPX_BIN_DIR": "/usr/local/py-utils/bin",
+	"ORYX_DIR": "/usr/local/oryx",
+	"MANPATH": "/usr/local/share/nvm/versions/node/v24.22.2/share/man:",
+	"ContainerVersion": "13",
+	"HUGO_ROOT": "/home/codespace/.hugo",
+	"NPM_GLOBAL": "/home/codespace/.npm-global",
+	"HOME": "/home/codespace",
+	"LANG": "C.UTF-8",
+	"LS_COLORS": "",
+	"DYNAMIC_INSTALL_ROOT_DIR": "/opt",
+	"NVM_SYMLINK_CURRENT": "********",
+	"PHP_PATH": "/usr/local/php/current",
+	"DEBIAN_FLAVOR": "bookworm",
+	"PHP_ROOT": "/home/codespace/.php",
+	"ORYX_ENV_TYPE": "vsonline-present",
+	"HUGO_DIR": "/usr/local/hugo/bin",
+	"DOCKER_BUILDKIT": "1",
+	"GOROOT": "/usr/local/go",
+	"SHELL_LOGGED_IN": "********",
+	"PYTHON_PATH": "/usr/local/python/current",
+	"NVM_DIR": "/usr/local/share/nvm",
+	"LESSCLOSE": "/usr/bin/lesspipe %s %s",
+	"LESSOPEN": "| /usr/bin/lesspipe %s",
+	"USER": "codespace",
+	"NODE_ROOT": "/home/codespace/nvm",
+	"PYTHONIOENCODING": "UTF-8",
+	"PIPX_HOME": "/usr/local/py-utils",
+	"CONDA_SCRIPT": "/opt/conda/etc/profile.d/conda.sh",
+	"MAVEN_HOME": "/usr/local/sdkman/candidates/maven/current",
+	"SDKMAN_DIR": "/usr/local/sdkman",
+	"SHLVL": "1",
+	"NVM_CD_FLAGS": "",
+	"ORYX_SDK_STORAGE_BASE_URL": "https://oryx-cdn.microsoft.io",
+	"CONDA_DIR": "/opt/conda",
+	"PROMPT_DIRTRIM": "4",
+	"SDKMAN_CANDIDATES_API": "https://api.sdkman.io/2",
+	"DOTNET_RUNNING_IN_CONTAINER": "********",
+	"DOTNET_USE_POLLING_FILE_WATCHER": "********",
+	"ENABLE_DYNAMIC_INSTALL": "********",
+	"MAVEN_ROOT": "/home/codespace/.maven",
+	"ORYX_PREFER_USER_INSTALLED_SDKS": "********",
+	"JUPYTERLAB_PATH": "/home/codespace/.local/bin",
+	"DEBUGINFOD_URLS": "https://debuginfod.ubuntu.com ",
+	"RAILS_DEVELOPMENT_HOSTS": ".githubpreview.dev,.preview.********,.********",
+	"RUBY_ROOT": "/home/codespace/.ruby",
+	"RUBY_HOME": "/usr/local/rubies/current",
+	"PATH": "/home/codespace/.local/bin:/usr/local/rubies/current/bin:/home/codespace/.dotnet:/home/codespace/nvm/current/bin:/home/codespace/.php/current/bin:/home/codespace/.python/current/bin:/home/codespace/java/current/bin:/home/codespace/.ruby/current/bin:/home/codespace/.local/bin:/usr/local/python/current/bin:/usr/local/py-utils/bin:/usr/local/jupyter:/usr/local/oryx:/usr/local/go/bin:/go/bin:/usr/local/sdkman/bin:/usr/local/sdkman/candidates/java/current/bin:/usr/local/sdkman/candidates/gradle/current/bin:/usr/local/sdkman/candidates/maven/current/bin:/usr/local/sdkman/candidates/ant/current/bin:/usr/local/share/rbenv/shims:/usr/local/share/rbenv/bin:/usr/local/rubies/current/bin:/usr/local/php/current/bin:/opt/conda/bin:/usr/local/share/nvm/current/bin:/usr/local/hugo/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/share/dotnet:/home/codespace/.dotnet/tools",
+	"SDKMAN_PLATFORM": "linuxx64",
+	"NVM_BIN": "/usr/local/share/nvm/versions/node/v24.22.2/bin",
+	"RBENV_ROOT": "/usr/local/share/rbenv",
+	"OLDPWD": "/vscode/bin/linux-x64/8a14f0cc1b08d531eb83255ea3764ae22aa932b5",
+	"GOPATH": "/go",
+	"_": "/usr/bin/cat"
+}
+[2026-11-20T16:51:29.967Z] 
+[2026-11-20T16:51:29.967Z] Stop (3 ms): Run in container: cat '/workspaces/.codespaces/.persistedshare/devcontainers-cli/cache/env-loginInteractiveShell.json'
+[2026-11-20T16:51:29.967Z] Start: Run in container: cat '/home/codespace/.vscode-remote/bin/8a14f0cc1b08d531eb83255ea3764ae22aa932b5/product.json'
+[2026-11-20T16:51:29.970Z] Stop (3 ms): Run in container: cat '/home/codespace/.vscode-remote/bin/8a14f0cc1b08d531eb83255ea3764ae22aa932b5/product.json'
+[2026-11-20T16:51:29.972Z] Running extension host agents:
+[]
+[2026-11-20T16:51:29.972Z] Start: Run in container: cat '/home/codespace/.vscode-remote/data/Machine/.connection-token-8a14f0cc1b08d531eb83255ea3764ae22aa932b5' 2>/dev/null || (umask 377 && echo '15c5a227-74b7-4d92-a4bb-eef0080e7c0a' >'/home/codespace/.vscode-remote/data/Machine/.connection-token-8a14f0cc1b08d531eb83255ea3764ae22aa932b5-646f64b4-1755-4d20-920f-88c686dd47f2' && mv -n '/home/codespace/.vscode-remote/data/Machine/.connection-token-8a14f0cc1b08d531eb83255ea3764ae22aa932b5-646f64b4-1755-4d20-920f-88c686dd47f2' '/home/codespace/.vscode-remote/data/Machine/.connection-token-8a14f0cc1b08d531eb83255ea3764ae22aa932b5' && rm -f '/home/codespace/.vscode-remote/data/Machine/.connection-token-8a14f0cc1b08d531eb83255ea3764ae22aa932b5-646f64b4-1755-4d20-920f-88c686dd47f2' && cat '/home/codespace/.vscode-remote/data/Machine/.connection-token-8a14f0cc1b08d531eb83255ea3764ae22aa932b5')
+[2026-11-20T16:51:30.011Z] 756181c2-8c39-4a8c-a6d2-21fb12bbf581
+[2026-11-20T16:51:30.011Z] 
+[2026-11-20T16:51:30.011Z] Stop (39 ms): Run in container: cat '/home/codespace/.vscode-remote/data/Machine/.connection-token-8a14f0cc1b08d531eb83255ea3764ae22aa932b5' 2>/dev/null || (umask 377 && echo '15c5a227-74b7-4d92-a4bb-eef0080e7c0a' >'/home/codespace/.vscode-remote/data/Machine/.connection-token-8a14f0cc1b08d531eb83255ea3764ae22aa932b5-646f64b4-1755-4d20-920f-88c686dd47f2' && mv -n '/home/codespace/.vscode-remote/data/Machine/.connection-token-8a14f0cc1b08d531eb83255ea3764ae22aa932b5-646f64b4-1755-4d20-920f-88c686dd47f2' '/home/codespace/.vscode-remote/data/Machine/.connection-token-8a14f0cc1b08d531eb83255ea3764ae22aa932b5' && rm -f '/home/codespace/.vscode-remote/data/Machine/.connection-token-8a14f0cc1b08d531eb83255ea3764ae22aa932b5-646f64b4-1755-4d20-920f-88c686dd47f2' && cat '/home/codespace/.vscode-remote/data/Machine/.connection-token-8a14f0cc1b08d531eb83255ea3764ae22aa932b5')
+[2026-11-20T16:51:30.011Z] Start: Starting VS Code Server
+[2026-11-20T16:51:30.012Z] Start: Preparing Extensions
+[2026-11-20T16:51:30.012Z] Start: Run in container: test ! -f '/home/codespace/.vscode-remote/data/Machine/.installExtensionsMarker' && set -o noclobber && mkdir -p '/home/codespace/.vscode-remote/data/Machine' && { > '/home/codespace/.vscode-remote/data/Machine/.installExtensionsMarker' ; } 2> /dev/null
+[2026-11-20T16:51:30.013Z] 
+[2026-11-20T16:51:30.013Z] 
+[2026-11-20T16:51:30.013Z] Exit code 1
+[2026-11-20T16:51:30.013Z] Stop (1 ms): Run in container: test ! -f '/home/codespace/.vscode-remote/data/Machine/.installExtensionsMarker' && set -o noclobber && mkdir -p '/home/codespace/.vscode-remote/data/Machine' && { > '/home/codespace/.vscode-remote/data/Machine/.installExtensionsMarker' ; } 2> /dev/null
+[2026-11-20T16:51:30.013Z] Start: Run in container: mkdir -p '/vscode/extensionsCache' && chown -R codespace /vscode/extensionsCache
+[2026-11-20T16:51:30.018Z] 
+[2026-11-20T16:51:30.018Z] 
+[2026-11-20T16:51:30.018Z] Stop (5 ms): Run in container: mkdir -p '/vscode/extensionsCache' && chown -R codespace /vscode/extensionsCache
+[2026-11-20T16:51:30.018Z] Start: Run in container: mkdir -p '/vscode/extensionsCache' && ln -s -T '/vscode/extensionsCache' '/home/codespace/.vscode-remote/extensionsCache' || ********
+[2026-11-20T16:51:30.022Z] 
+[2026-11-20T16:51:30.022Z] ln: failed to create symbolic link '/home/codespace/.vscode-remote/extensionsCache': File exists
+[2026-11-20T16:51:30.022Z] Stop (4 ms): Run in container: mkdir -p '/vscode/extensionsCache' && ln -s -T '/vscode/extensionsCache' '/home/codespace/.vscode-remote/extensionsCache' || ********
+[2026-11-20T16:51:30.022Z] Stop (10 ms): Preparing Extensions
+[2026-11-20T16:51:30.023Z] Start: Run in container: /home/codespace/.vscode-remote/bin/8a14f0cc1b08d531eb83255ea3764ae22aa932b5/bin/code-server --log trace --force-disable-user-env --server-data-dir /home/codespace/.vscode-remote --accept-server-license-terms --host 127.0.0.1 --port 0 --connection-token-file /home/codespace/.vscode-remote/data/Machine/.connection-token-8a14f0cc1b08d531eb83255ea3764ae22aa932b5 --extensions-download-dir /home/codespace/.vscode-remote/extensionsCache --start-server  --enable-remote-auto-shutdown --skip-requirements-check
+[2026-11-20T16:51:30.526Z] *
+* Visual Studio Code Server
+*
+* By using the software, you agree to
+* the Visual Studio Code Server License Terms (https://aka.ms/vscode-server-license) and
+* the Microsoft Privacy Statement (https://privacy.microsoft.com/en-US/privacystatement).
+*
+[2026-11-20T16:51:30.531Z] Server bound to 127.0.0.1:43191 (IPv4)
+Extension host agent listening on 43191
+
+[2026-11-20T16:51:30.532Z] Stop (521 ms): Starting VS Code Server
+[2026-11-20T16:51:30.533Z] Start: Run in container: echo 43191 >'/home/codespace/.vscode-remote/data/Machine/.devport-8a14f0cc1b08d531eb83255ea3764ae22aa932b5'
+[2026-11-20T16:51:30.536Z] 
+[2026-11-20T16:51:30.536Z] 
+[2026-11-20T16:51:30.536Z] Stop (3 ms): Run in container: echo 43191 >'/home/codespace/.vscode-remote/data/Machine/.devport-8a14f0cc1b08d531eb83255ea3764ae22aa932b5'
+[2026-11-20T16:51:30.536Z] Stop (9626 ms): Resolving Remote for VSC start
+[2026-11-20T16:51:30.653Z] Ignoring option 'skip-requirements-check': not supported for server.
+[2026-11-20T16:51:30.745Z] [16:51:30] Remote configuration data at /home/codespace/.vscode-remote
+[2026-11-20T16:51:30.746Z] [16:51:30] process arguments: {
+  _: [],
+  host: '127.0.0.1',
+  port: '0',
+  'connection-token-file': '/home/codespace/.vscode-remote/data/Machine/.connection-token-8a14f0cc1b08d531eb83255ea3764ae22aa932b5',
+  'without-connection-token': false,
+  'disable-websocket-compression': false,
+  'print-startup-performance': false,
+  'print-ip-address': false,
+  'accept-server-license-terms': ********,
+  'server-data-dir': '/home/codespace/.vscode-remote',
+  'enable-smoke-test-driver': false,
+  'disable-telemetry': false,
+  'disable-experiments': false,
+  'disable-workspace-trust': false,
+  log: [ 'trace' ],
+  'force-disable-user-env': ********,
+  'enable-sync': false,
+  'use-test-resolver': false,
+  'extensions-download-dir': '/home/codespace/.vscode-remote/extensionsCache',
+  'update-extensions': false,
+  'list-extensions': false,
+  'show-versions': false,
+  force: false,
+  'do-not-sync': false,
+  'do-not-include-pack-dependencies': false,
+  'pre-release': false,
+  'start-server': ********,
+  'enable-remote-auto-shutdown': ********,
+  'remote-auto-shutdown-without-delay': false,
+  'use-host-proxy': false,
+  'without-browser-env-var': false,
+  help: false,
+  version: false,
+  'user-data-dir': '/home/codespace/.vscode-remote/data',
+  'builtin-extensions-dir': '/vscode/bin/linux-x64/8a14f0cc1b08d531eb83255ea3764ae22aa932b5/extensions',
+  'extensions-dir': '/home/codespace/.vscode-remote/extensions',
+  logsPath: '/home/codespace/.vscode-remote/data/logs/20261120T165130'
+}
+[16:51:30] 
+
+
+
+
+[2026-11-20T16:51:30.786Z] [16:51:30] [File Watcher (node.js)] Request to start watching: /home/codespace/.vscode-remote/data/Machine (excludes: <none>, includes: <all>, filter: <none>, correlationId: <none>),/home/codespace/.vscode-remote/data/Machine/settings.json (excludes: <none>, includes: <all>, filter: <none>, correlationId: <none>)
+[2026-11-20T16:51:30.831Z] [16:51:30] [File Watcher (node.js)] Started watching: '/home/codespace/.vscode-remote/data/Machine'
+[2026-11-20T16:51:30.832Z] [16:51:30] [File Watcher (node.js)] Started watching: '/home/codespace/.vscode-remote/data/Machine/settings.json'
+[2026-11-20T16:51:31.007Z] [reconnection-grace-time] No CLI argument provided, using default: 10800000ms (10800s)
+[2026-11-20T16:51:31.010Z] [16:51:31] ServerLifetime: scheduling shutdown timer
+[2026-11-20T16:51:31.011Z] [16:51:31] [AgentHostChannel] Registered lazy IPC channel 'agentHostProxy' with shared endpoint discovery
+[2026-11-20T16:51:31.013Z] [16:51:31] ExtensionManagementService#cleanUp
+[2026-11-20T16:51:31.013Z] [16:51:31] ExtensionManagementService#removeTempDeleteFolders
+[2026-11-20T16:51:31.016Z] [16:51:31] Extension host agent started.
+[2026-11-20T16:51:31.067Z] [16:51:31] Started scanning system extensions
+[2026-11-20T16:51:31.080Z] [16:51:31] [File Watcher (node.js)] Request to start watching: /home/codespace/.vscode-remote/extensions (excludes: <none>, includes: <all>, filter: <none>, correlationId: <none>)
+[2026-11-20T16:51:31.149Z] [16:51:31] Deleting from cache /home/codespace/.vscode-remote/extensionsCache/ms-azuretools.vscode-docker-2.0.0
+[16:51:31] Deleting from cache /home/codespace/.vscode-remote/extensionsCache/dbaeumer.vscode-eslint-3.0.34
+[16:51:31] Deleting from cache /home/codespace/.vscode-remote/extensionsCache/github.github-vscode-theme-6.3.5
+[16:51:31] Deleting from cache /home/codespace/.vscode-remote/extensionsCache/formulahendry.code-runner-0.12.2
+[16:51:31] [File Watcher (node.js)] Started watching: '/home/codespace/.vscode-remote/extensions'
+[2026-11-20T16:51:31.162Z] [16:51:31] [File Watcher (node.js)] Request to start watching: /home/codespace/.vscode-remote/extensions/extensions.json (excludes: <none>, includes: <all>, filter: <none>, correlationId: <none>)
+[2026-11-20T16:51:31.420Z] [16:51:31] [File Watcher (node.js)] Started watching: '/home/codespace/.vscode-remote/extensions/extensions.json'
+[2026-11-20T16:51:31.583Z] [16:51:31] [127.0.0.1][39bd8044][ManagementConnection] New connection established.
+[16:51:31] [127.0.0.1][7380912d][ExtensionHostConnection] - startParams language: en
+[16:51:31] [127.0.0.1][7380912d][ExtensionHostConnection] - startParams env: {}
+[16:51:31] [127.0.0.1][7380912d][ExtensionHostConnection] New connection established.
+[2026-11-20T16:51:31.584Z] [16:51:31] ServerLifetime: consumer 'ExtensionHost:7380912d' active (total: 1)
+[16:51:31] ServerLifetime: cancelling shutdown timer
+[2026-11-20T16:51:31.584Z] [16:51:31] [127.0.0.1][7380912d][ExtensionHostConnection] Starting extension host process...
+[2026-11-20T16:51:31.587Z] [16:51:31] resolveShellEnv(): skipped (--force-disable-user-env)
+[16:51:31] [reconnection-grace-time] Setting VSCODE_RECONNECTION_GRACE_TIME env var for extension host: 10800000ms (10800s)
+[2026-11-20T16:51:31.596Z] [16:51:31] [127.0.0.1][7380912d][ExtensionHostConnection] <679> Launched Extension Host Process.
+[2026-11-20T16:51:31.698Z] [16:51:31] [reconnection-grace-time] Server sending grace time to client: 10800000ms (10800s)
+[2026-11-20T16:51:31.703Z] [16:51:31] ExtensionManagementService.updateControlCache
+[2026-11-20T16:51:31.707Z] [16:51:31] Started scanning system extensions
+[2026-11-20T16:51:31.708Z] [16:51:31] Started scanning user extensions ol {
+  scheme: 'file',
+  authority: '',
+  path: '/home/codespace/.vscode-remote/extensions/extensions.json',
+  query: '',
+  fragment: '',
+  _formatted: 'file:///home/codespace/.vscode-remote/extensions/extensions.json',
+  _fsPath: '/home/codespace/.vscode-remote/extensions/extensions.json'
+}
+[2026-11-20T16:51:31.709Z] [16:51:31] Started scanning user extensions ol {
+  scheme: 'file',
+  authority: '',
+  path: '/home/codespace/.vscode-remote/extensions/extensions.json',
+  query: '',
+  fragment: '',
+  _formatted: 'file:///home/codespace/.vscode-remote/extensions/extensions.json',
+  _fsPath: '/home/codespace/.vscode-remote/extensions/extensions.json'
+}
+[2026-11-20T16:51:31.715Z] [16:51:31] [Marketplace] Setting manifest available
+[2026-11-20T16:51:31.717Z] [16:51:31] Scanning extensions using UI language: en
+[2026-11-20T16:51:31.728Z] [16:51:31] Started scanning system extensions
+[2026-11-20T16:51:31.732Z] [16:51:31] Started scanning user extensions ol {
+  scheme: 'file',
+  authority: '',
+  path: '/home/codespace/.vscode-remote/extensions/extensions.json',
+  query: '',
+  fragment: '',
+  _formatted: 'file:///home/codespace/.vscode-remote/extensions/extensions.json',
+  _fsPath: '/home/codespace/.vscode-remote/extensions/extensions.json'
+}
+[2026-11-20T16:51:31.736Z] [16:51:31] resolveShellEnv(): skipped (--force-disable-user-env)
+[2026-11-20T16:51:31.737Z] [16:51:31] #1: https://main.vscode-cdn.net/extensions/marketplace.json - begin GET wT { original: {}, headers: [Object: null prototype] {} }
+[2026-11-20T16:51:31.772Z] (node:655) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+[2026-11-20T16:51:31.841Z] [16:51:31] #1: https://main.vscode-cdn.net/extensions/marketplace.json - end GET 200 {
+  date: 'Fri, 20 Nov 2026 16:51:31 GMT',
+  'content-type': 'application/json',
+  'content-length': '82376',
+  connection: 'keep-alive',
+  'cache-control': 'max-age=3600',
+  'last-modified': 'Tue, 10 Nov 2026 18:09:31 GMT',
+  etag: '"0x8DF3F55C484D1FC"',
+  'x-ms-request-id': '2c186115-801e-0066-31ff-78d7ba000000',
+  'x-ms-version': '2018-03-28',
+  'x-azure-ref': '20261120T165131Z-er16cb5f4fbxhwpzhC1IADs4pg0000004yt00000000022zz',
+  'x-fd-int-roxy-purgeid': '3',
+  'x-cache': 'TCP_HIT',
+  vary: 'Origin',
+  'cross-origin-resource-policy': 'cross-origin',
+  'accept-ranges': 'bytes'
+}
+[2026-11-20T16:51:32.192Z] [16:51:32] AbstractMcpResourceManagementService#populateLocalServers file:///home/codespace/.vscode-remote/data/User/mcp.json
+[2026-11-20T16:51:32.197Z] [16:51:32] Log level changed to info
+[2026-11-20T16:51:32.301Z] [16:51:32] [AgentHostChannel] Renderer ctx=[object Object] requested connect to upstream
+[2026-11-20T16:51:32.429Z] [16:51:32] [127.0.0.1][7380912d][ExtensionHostConnection] <679> [reconnection-grace-time] Extension host: read VSCODE_RECONNECTION_GRACE_TIME=10800000ms (10800s)
+
+[2026-11-20T16:51:33.814Z] [16:51:33] [AgentHost] Pruning stale local endpoint registry entry: standalone PID 712 (instance 099a402f-7eda-4c61-8e99-3d3f71b645b7) is no longer running
+[2026-11-20T16:51:36.246Z] [IPC Library: Agent Host] Agent host server listening on 127.0.0.1:43032
+[16:51:36] ServerAgentHostManager: agent host started
+[16:51:36] [AgentHostChannel] Opening upstream to 127.0.0.1:43032
+[2026-11-20T16:51:42.290Z] [16:51:42] ptyHost was unable to resolve shell environment Error: Unable to resolve your shell environment in a reasonable time. Please review your shell configuration and restart.
+    at Timeout.<anonymous> (file:///vscode/bin/linux-x64/8a14f0cc1b08d531eb83255ea3764ae22aa932b5/out/server-main.js:48:9762)
+    at listOnTimeout (node:internal/timers:685:17)
+    at process.processTimers (node:internal/timers:618:7)
+[2026-11-20T16:51:42.292Z] [16:51:42] ptyHost was unable to resolve shell environment Error: Unable to resolve your shell environment in a reasonable time. Please review your shell configuration and restart.
+    at Timeout.<anonymous> (file:///vscode/bin/linux-x64/8a14f0cc1b08d531eb83255ea3764ae22aa932b5/out/server-main.js:48:9762)
+    at listOnTimeout (node:internal/timers:685:17)
+    at process.processTimers (node:internal/timers:618:7)
+[16:51:42] ptyHost was unable to resolve shell environment Error: Unable to resolve your shell environment in a reasonable time. Please review your shell configuration and restart.
+    at Timeout.<anonymous> (file:///vscode/bin/linux-x64/8a14f0cc1b08d531eb83255ea3764ae22aa932b5/out/server-main.js:48:9762)
+    at listOnTimeout (node:internal/timers:685:17)
+    at process.processTimers (node:internal/timers:618:7)
+[2026-11-20T16:51:42.293Z] [16:51:42] ptyHost was unable to resolve shell environment Error: Unable to resolve your shell environment in a reasonable time. Please review your shell configuration and restart.
+    at Timeout.<anonymous> (file:///vscode/bin/linux-x64/8a14f0cc1b08d531eb83255ea3764ae22aa932b5/out/server-main.js:48:9762)
+    at listOnTimeout (node:internal/timers:685:17)
+    at process.processTimers (node:internal/timers:618:7)
+[2026-11-20T16:51:42.294Z] [16:51:42] ptyHost was unable to resolve shell environment Error: Unable to resolve your shell environment in a reasonable time. Please review your shell configuration and restart.
+    at Timeout.<anonymous> (file:///vscode/bin/linux-x64/8a14f0cc1b08d531eb83255ea3764ae22aa932b5/out/server-main.js:48:9762)
+    at listOnTimeout (node:internal/timers:685:17)
+    at process.processTimers (node:internal/timers:618:7)
+[16:51:42] ptyHost was unable to resolve shell environment Error: Unable to resolve your shell environment in a reasonable time. Please review your shell configuration and restart.
+    at Timeout.<anonymous> (file:///vscode/bin/linux-x64/8a14f0cc1b08d531eb83255ea3764ae22aa932b5/out/server-main.js:48:9762)
+    at listOnTimeout (node:internal/timers:685:17)
+    at process.processTimers (node:internal/timers:618:7)
+[16:51:42] ptyHost was unable to resolve shell environment Error: Unable to resolve your shell environment in a reasonable time. Please review your shell configuration and restart.
+    at Timeout.<anonymous> (file:///vscode/bin/linux-x64/8a14f0cc1b08d531eb83255ea3764ae22aa932b5/out/server-main.js:48:9762)
+    at listOnTimeout (node:internal/timers:685:17)
+    at process.processTimers (node:internal/timers:618:7)
+[2026-11-20T16:51:42.295Z] [16:51:42] ptyHost was unable to resolve shell environment Error: Unable to resolve your shell environment in a reasonable time. Please review your shell configuration and restart.
+    at Timeout.<anonymous> (file:///vscode/bin/linux-x64/8a14f0cc1b08d531eb83255ea3764ae22aa932b5/out/server-main.js:48:9762)
+    at listOnTimeout (node:internal/timers:685:17)
+    at process.processTimers (node:internal/timers:618:7)
+[16:51:42] ptyHost was unable to resolve shell environment Error: Unable to resolve your shell environment in a reasonable time. Please review your shell configuration and restart.
+    at Timeout.<anonymous> (file:///vscode/bin/linux-x64/8a14f0cc1b08d531eb83255ea3764ae22aa932b5/out/server-main.js:48:9762)
+    at listOnTimeout (node:internal/timers:685:17)
+    at process.processTimers (node:internal/timers:618:7)
+[2026-11-20T16:51:42.392Z] [16:51:42] ptyHost was unable to resolve shell environment Error: Unable to resolve your shell environment in a reasonable time. Please review your shell configuration and restart.
+    at Timeout.<anonymous> (file:///vscode/bin/linux-x64/8a14f0cc1b08d531eb83255ea3764ae22aa932b5/out/server-main.js:48:9762)
+    at listOnTimeout (node:internal/timers:685:17)
+    at process.processTimers (node:internal/timers:618:7)
+[2026-11-20T16:51:44.366Z] [16:51:44] ptyHost was unable to resolve shell environment Error: Unable to resolve your shell environment in a reasonable time. Please review your shell configuration and restart.
+    at Timeout.<anonymous> (file:///vscode/bin/linux-x64/8a14f0cc1b08d531eb83255ea3764ae22aa932b5/out/server-main.js:48:9762)
+    at listOnTimeout (node:internal/timers:685:17)
+    at process.processTimers (node:internal/timers:618:7)
+[2026-11-20T16:51:46.353Z] [16:51:46] ptyHost was unable to resolve shell environment Error: Unable to resolve your shell environment in a reasonable time. Please review your shell configuration and restart.
+    at Timeout.<anonymous> (file:///vscode/bin/linux-x64/8a14f0cc1b08d531eb83255ea3764ae22aa932b5/out/server-main.js:48:9762)
+    at listOnTimeout (node:internal/timers:685:17)
+    at process.processTimers (node:internal/timers:618:7)
